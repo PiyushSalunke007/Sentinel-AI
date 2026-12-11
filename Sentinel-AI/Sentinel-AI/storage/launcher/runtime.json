@@ -1,0 +1,24 @@
+﻿{
+    "projectRoot":  "C:\\Users\\sahil\\Downloads\\Sentinel-AI\\Sentinel-AI",
+    "updatedUtc":  "2026-10-23T06:44:04.7029268Z",
+    "processes":  [
+                      {
+                          "kind":  "backend",
+                          "pid":  14952,
+                          "executablePath":  "C:\\Users\\sahil\\Downloads\\Sentinel-AI\\Sentinel-AI\\.venv\\Scripts\\python.exe",
+                          "commandMarker":  "app.main:app",
+                          "startTimeUtc":  "2026-10-23T06:44:00.4801669Z",
+                          "stdoutPath":  "C:\\Users\\sahil\\Downloads\\Sentinel-AI\\Sentinel-AI\\storage\\launcher\\logs\\backend-20261023-121400.out.log",
+                          "stderrPath":  "C:\\Users\\sahil\\Downloads\\Sentinel-AI\\Sentinel-AI\\storage\\launcher\\logs\\backend-20261023-121400.err.log"
+                      },
+                      {
+                          "kind":  "frontend",
+                          "pid":  16860,
+                          "executablePath":  "C:\\Program Files\\nodejs\\node.exe",
+                          "commandMarker":  "vite.js",
+                          "startTimeUtc":  "2026-10-23T06:44:04.1736306Z",
+                          "stdoutPath":  "C:\\Users\\sahil\\Downloads\\Sentinel-AI\\Sentinel-AI\\storage\\launcher\\logs\\frontend-20261023-121404.out.log",
+                          "stderrPath":  "C:\\Users\\sahil\\Downloads\\Sentinel-AI\\Sentinel-AI\\storage\\launcher\\logs\\frontend-20261023-121404.err.log"
+                      }
+                  ]
+}
